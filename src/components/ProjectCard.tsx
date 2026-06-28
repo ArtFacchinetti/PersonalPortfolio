@@ -1,10 +1,11 @@
-import type { Project } from '../data'
+import type { PortfolioData, Project } from '../data-types'
 
 type ProjectCardProps = {
   project: Project
+  labels: PortfolioData['labels']
 }
 
-export function ProjectCard({ project }: ProjectCardProps) {
+export function ProjectCard({ project, labels }: ProjectCardProps) {
   return (
     <article className="group overflow-hidden rounded-lg border border-zinc-200 bg-white transition hover:-translate-y-1 hover:border-zinc-300 hover:shadow-xl hover:shadow-zinc-200/60 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-zinc-700 dark:hover:shadow-black/20">
       {project.image ? (
@@ -26,7 +27,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <p className="mt-4 text-base leading-7 text-zinc-600 dark:text-zinc-400">
           {project.description}
         </p>
-        <ul className="mt-5 flex flex-wrap gap-2" aria-label={`Stack de ${project.title}`}>
+        <ul
+          className="mt-5 flex flex-wrap gap-2"
+          aria-label={`${labels.projectStackAria} ${project.title}`}
+        >
           {project.stack.map((item) => (
             <li
               key={item}
@@ -41,13 +45,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
             href={project.href}
             className="text-emerald-700 underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-600 dark:text-emerald-400"
           >
-            Preview
+            {labels.preview}
           </a>
           <a
             href={project.repo}
             className="text-zinc-600 underline-offset-4 hover:text-zinc-950 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-600 dark:text-zinc-400 dark:hover:text-white"
           >
-            Repositorio
+            {labels.repository}
           </a>
         </div>
       </div>

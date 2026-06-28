@@ -1,4 +1,4 @@
-import type { SocialLink } from '../data'
+import type { PortfolioData, SocialLink } from '../data-types'
 import { Section } from './Section'
 
 type ContactProps = {
@@ -6,14 +6,15 @@ type ContactProps = {
     email: string
   }
   links: SocialLink[]
+  labels: PortfolioData['labels']
 }
 
-export function Contact({ owner, links }: ContactProps) {
+export function Contact({ owner, links, labels }: ContactProps) {
   return (
     <Section
       id="contact"
-      eyebrow="Contato"
-      title="Entre em contato, te respondo a qualquer hora!"
+      eyebrow={labels.contactEyebrow}
+      title={labels.contactTitle}
     >
       <div className="rounded-lg border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
         <a

@@ -1,17 +1,18 @@
 import { Section } from './Section'
+import type { PortfolioData } from '../data-types'
 
 type AboutProps = {
   body: string[]
-  current: string
   skills: string[]
+  labels: PortfolioData['labels']
 }
 
-export function About({ body, skills }: AboutProps) {
+export function About({ body, skills, labels }: AboutProps) {
   return (
     <Section
       id="about"
-      eyebrow="Sobre"
-      title="Quem sou eu e como posso te ajudar."
+      eyebrow={labels.aboutEyebrow}
+      title={labels.aboutTitle}
     >
       <div className="space-y-8">
         <div className="space-y-5 text-lg leading-8 text-zinc-700 dark:text-zinc-300">
@@ -19,7 +20,7 @@ export function About({ body, skills }: AboutProps) {
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
-        <ul className="flex flex-wrap gap-2" aria-label="Tecnologias e areas de atuacao">
+        <ul className="flex flex-wrap gap-2" aria-label={labels.skillsAria}>
           {skills.map((skill) => (
             <li
               key={skill}

@@ -1,4 +1,4 @@
-import type { SocialLink } from '../data'
+import type { PortfolioData, SocialLink } from '../data-types'
 
 type HeroProps = {
   owner: {
@@ -9,9 +9,10 @@ type HeroProps = {
     languages: string
   }
   links: SocialLink[]
+  labels: PortfolioData['labels']
 }
 
-export function Hero({ owner, links }: HeroProps) {
+export function Hero({ owner, links, labels }: HeroProps) {
   return (
     <section className="mx-auto grid min-h-[calc(100svh-4rem)] w-full max-w-6xl content-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[1.25fr_0.75fr] lg:px-10">
       <div>
@@ -29,18 +30,20 @@ export function Hero({ owner, links }: HeroProps) {
             href="#contact"
             className="inline-flex items-center justify-center rounded-md bg-zinc-950 px-5 py-3 text-sm font-medium text-white transition hover:bg-emerald-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:bg-white dark:text-zinc-950 dark:hover:bg-emerald-200"
           >
-            Entrar em contato
+            {labels.contactCta}
           </a>
           <a
             href="#projects"
             className="inline-flex items-center justify-center rounded-md border border-zinc-300 bg-white px-5 py-3 text-sm font-medium text-zinc-950 transition hover:border-zinc-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:border-white"
           >
-            Ver projetos
+            {labels.projectsCta}
           </a>
         </div>
       </div>
       <aside className="self-end border-l border-zinc-200 pl-5 dark:border-zinc-800">
-        <p className="text-sm text-zinc-500 dark:text-zinc-500">Línguas</p>
+        <p className="text-sm text-zinc-500 dark:text-zinc-500">
+          {labels.languages}
+        </p>
         <p className="mt-1 text-base font-medium text-zinc-950 dark:text-white">
           {owner.languages}
         </p>
