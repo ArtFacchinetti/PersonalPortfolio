@@ -11,8 +11,7 @@ export function Projects({ projects }: ProjectsProps) {
     <Section
       id="projects"
       eyebrow="Projetos"
-      title="Trabalhos selecionados com foco em interface e produto."
-      description="Cards editaveis para destacar contexto, tecnologias e links principais."
+      title="Veja o que já fiz, sozinho e em equipe."
     >
       <div className="grid gap-5 md:grid-cols-2">
         {projects.map((project) => (

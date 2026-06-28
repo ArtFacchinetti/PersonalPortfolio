@@ -4,7 +4,6 @@ type SectionProps = {
   id: string
   eyebrow: string
   title: string
-  description?: string
   children: ReactNode
 }
 
@@ -12,7 +11,6 @@ export function Section({
   id,
   eyebrow,
   title,
-  description,
   children,
 }: SectionProps) {
   return (
@@ -25,11 +23,6 @@ export function Section({
           <h2 className="mt-4 max-w-sm text-3xl font-semibold leading-tight text-zinc-950 dark:text-white">
             {title}
           </h2>
-          {description ? (
-            <p className="mt-4 max-w-md text-base leading-7 text-zinc-600 dark:text-zinc-400">
-              {description}
-            </p>
-          ) : null}
         </div>
         <div>{children}</div>
       </div>

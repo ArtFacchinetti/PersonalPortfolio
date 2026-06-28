@@ -6,13 +6,12 @@ type AboutProps = {
   skills: string[]
 }
 
-export function About({ body, current, skills }: AboutProps) {
+export function About({ body, skills }: AboutProps) {
   return (
     <Section
       id="about"
       eyebrow="Sobre"
-      title="Clareza visual, codigo organizado e foco na experiencia."
-      description={current}
+      title="Quem sou eu e como posso te ajudar."
     >
       <div className="space-y-8">
         <div className="space-y-5 text-lg leading-8 text-zinc-700 dark:text-zinc-300">

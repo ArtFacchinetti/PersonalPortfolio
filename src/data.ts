@@ -20,10 +20,10 @@ export const portfolio = {
     name: 'Arthur Facchinetti',
     role: 'Fullstack Developer',
     email: 'arthurfacchinetti10@gmail.com',
-    location: 'Brasil',
-    headline: 'Construo interfaces React claras, responsivas e focadas em produto.',
+    languages: 'Português, Inglês',
+    headline: 'Traçando meu caminho no mundo tech.',
     summary:
-      'Portfolio minimalista para apresentar projetos, stack e formas de contato com leitura rapida.',
+      'Portfólio dos meus projetos de desenvovimento web.',
   },
   navLinks: [
     { label: 'Sobre', href: '#about' },
@@ -31,24 +31,21 @@ export const portfolio = {
     { label: 'Contato', href: '#contact' },
   ],
   socialLinks: [
-    { label: 'GitHub', href: 'https://github.com/' },
+    { label: 'GitHub', href: 'https://github.com/ArtFacchinetti' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
     { label: 'Email', href: 'mailto:email@exemplo.com' },
   ],
   about: [
-    'Sou uma pessoa desenvolvedora frontend com foco em criar experiencias web simples de usar, bem estruturadas e faceis de manter.',
-    'Gosto de transformar requisitos em telas objetivas, com componentes reutilizaveis, boa responsividade e atencao aos detalhes de interacao.',
+    'Sou desenvolvedor fullstack, com foco em UX/UI, responsividade e velocidade de carregamento. Desenvolvimento de APIs confiáveis, seguras e bem documentadas. Faço planejamento, configuração e controle de bancos de dados relacionais e não-relacionais.',
+    'Gosto de entender como as coisas funcionam e criar a partir disso, buscando me consolidar como um profissional competente na área tech.',
   ],
-  current: 'Disponivel para oportunidades frontend, freelas e colaboracoes em produtos digitais.',
+  current: 'Disponível para oportunidades na área do desenvolviemnto web.',
   skills: [
     'React',
     'TypeScript',
-    'Tailwind CSS',
-    'Vite',
-    'Design Systems',
-    'Acessibilidade',
-    'Responsive UI',
-    'Git',
+    'UX,UI',
+    'PostgreSQL',
+    'MongoDb'
   ],
   projects: [
     {

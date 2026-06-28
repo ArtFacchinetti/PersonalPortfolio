@@ -13,8 +13,7 @@ export function Contact({ owner, links }: ContactProps) {
     <Section
       id="contact"
       eyebrow="Contato"
-      title="Vamos conversar sobre seu proximo projeto."
-      description="Envie uma mensagem ou acesse os perfis abaixo para continuar a conversa."
+      title="Entre em contato, te respondo a qualquer hora!"
     >
       <div className="rounded-lg border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
         <a

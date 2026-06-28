@@ -6,7 +6,7 @@ type HeroProps = {
     role: string
     headline: string
     summary: string
-    location: string
+    languages: string
   }
   links: SocialLink[]
 }
@@ -40,9 +40,9 @@ export function Hero({ owner, links }: HeroProps) {
         </div>
       </div>
       <aside className="self-end border-l border-zinc-200 pl-5 dark:border-zinc-800">
-        <p className="text-sm text-zinc-500 dark:text-zinc-500">Base</p>
+        <p className="text-sm text-zinc-500 dark:text-zinc-500">Línguas</p>
         <p className="mt-1 text-base font-medium text-zinc-950 dark:text-white">
-          {owner.location}
+          {owner.languages}
         </p>
         <div className="mt-8 flex flex-wrap gap-x-5 gap-y-3">
           {links.map((link) => (
