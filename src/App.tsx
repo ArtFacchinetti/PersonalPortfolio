@@ -6,13 +6,16 @@ import { Nav } from './components/Nav'
 import { Projects } from './components/Projects'
 import { portfolioEn } from './data-en'
 import { portfolioPt } from './data-pt'
-import type { Language } from './data-types'
+import type { Language, Theme } from './data-types'
 
 function App() {
   const [language, setLanguage] = useState<Language>(() => {
     const savedLanguage = localStorage.getItem('portfolio-language')
     return savedLanguage === 'en' ? 'en' : 'pt'
   })
+  const [theme, setTheme] = useState<Theme>(() =>
+    document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+  )
   const portfolio = language === 'pt' ? portfolioPt : portfolioEn
 
   useEffect(() => {
@@ -20,8 +23,17 @@ function App() {
     document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en'
   }, [language])
 
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', theme === 'dark')
+    localStorage.setItem('portfolio-theme', theme)
+  }, [theme])
+
   const toggleLanguage = () => {
     setLanguage((currentLanguage) => (currentLanguage === 'pt' ? 'en' : 'pt'))
+  }
+
+  const toggleTheme = () => {
+    setTheme((currentTheme) => (currentTheme === 'light' ? 'dark' : 'light'))
   }
 
   return (
@@ -30,7 +42,9 @@ function App() {
         owner={portfolio.owner}
         links={portfolio.navLinks}
         labels={portfolio.labels}
+        theme={theme}
         onLanguageToggle={toggleLanguage}
+        onThemeToggle={toggleTheme}
       />
       <main>
         <Hero

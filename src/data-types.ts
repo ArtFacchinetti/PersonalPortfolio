@@ -1,4 +1,5 @@
 export type Language = 'pt' | 'en'
+export type Theme = 'light' | 'dark'
 
 export type SocialLink = {
   label: string
@@ -33,6 +34,8 @@ export type PortfolioData = {
     navAria: string
     languageToggle: string
     languageCode: string
+    lightModeToggle: string
+    darkModeToggle: string
     contactCta: string
     projectsCta: string
     languages: string

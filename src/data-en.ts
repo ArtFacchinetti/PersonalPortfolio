@@ -59,6 +59,8 @@ export const portfolioEn = {
     navAria: 'Main navigation',
     languageToggle: 'Change language to Portuguese',
     languageCode: 'PT',
+    lightModeToggle: 'Switch to light mode',
+    darkModeToggle: 'Switch to dark mode',
     contactCta: 'Get in touch',
     projectsCta: 'View projects',
     languages: 'Languages',

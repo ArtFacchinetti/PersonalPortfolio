@@ -1,4 +1,5 @@
 import { Section } from './Section'
+import { TechnologyIcon } from './TechnologyIcon'
 import type { PortfolioData } from '../data-types'
 
 type AboutProps = {
@@ -24,8 +25,9 @@ export function About({ body, skills, labels }: AboutProps) {
           {skills.map((skill) => (
             <li
               key={skill}
-              className="rounded-md border border-zinc-200 bg-white px-3 py-2 text-sm font-medium text-zinc-700 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+              className="inline-flex items-center gap-2 rounded-md border border-zinc-200 bg-white px-3 py-2 text-sm font-medium text-zinc-700 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-sm dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-zinc-700"
             >
+              <TechnologyIcon technology={skill} />
               {skill}
             </li>
           ))}
