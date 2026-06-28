@@ -1,4 +1,4 @@
-import heroImage from './assets/hero.png'
+import project_1 from './assets/project_1.png'
 import type { PortfolioData } from './data-types'
 
 export const portfolioEn = {
@@ -17,7 +17,7 @@ export const portfolioEn = {
   ],
   socialLinks: [
     { label: 'GitHub', href: 'https://github.com/ArtFacchinetti' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/arthur-facchinetti/' },
     { label: 'Email', href: 'mailto:arthurfacchinetti10@gmail.com' },
   ],
   about: [
@@ -27,31 +27,22 @@ export const portfolioEn = {
   skills: ['React', 'TypeScript', 'UX/UI', 'PostgreSQL', 'MongoDB'],
   projects: [
     {
-      title: 'Product Dashboard',
+      title: 'CRM Audit Logs',
       description:
-        'A responsive interface for tracking metrics, statuses, and important actions in one seamless flow.',
-      stack: ['React', 'TypeScript', 'Tailwind'],
-      href: '#',
-      repo: '#',
-      image: heroImage,
+        'An audit log system and interface for a lead management CRM.',
+      stack: ['React', 'TypeScript', 'Nest', 'Prisma'],
+      href: 'https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads',
+      repo: 'https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads',
       year: '2026',
     },
     {
-      title: 'SaaS Landing Page',
+      title: 'Interactive Map',
       description:
-        'A focused page designed to present the value proposition, pricing plans, and conversion call to action.',
-      stack: ['React', 'Tailwind', 'Vite'],
-      href: '#',
-      repo: '#',
-      year: '2026',
-    },
-    {
-      title: 'Component Library',
-      description:
-        'A set of reusable components with consistent visual patterns, states, and variants.',
-      stack: ['TypeScript', 'CSS', 'A11y'],
-      href: '#',
-      repo: '#',
+        'An interactive map for college schedules, featuring automatic updates and API integration.',
+      stack: ['HTML', 'CSS', 'JS'],
+      href: 'https://gerenciamento-pedagogico.vercel.app/mapa-guest',
+      repo: 'https://github.com/ErrorSquad-ABP/Gerenciamento_Pedagogico-Front',
+      image: project_1,
       year: '2025',
     },
   ],

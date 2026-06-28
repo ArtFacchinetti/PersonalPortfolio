@@ -1,4 +1,4 @@
-import heroImage from './assets/hero.png'
+import project_1 from './assets/project_1.png'
 import type { PortfolioData } from './data-types'
 
 export const portfolioPt = {
@@ -17,8 +17,8 @@ export const portfolioPt = {
   ],
   socialLinks: [
     { label: 'GitHub', href: 'https://github.com/ArtFacchinetti' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
-    { label: 'E-mail', href: 'mailto:arthurfacchinetti10@gmail.com' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/arthur-facchinetti/' },
+    { label: 'Email', href: 'mailto:arthurfacchinetti10@gmail.com' },
   ],
   about: [
     'Sou desenvolvedor full stack, com foco em UX/UI, responsividade e velocidade de carregamento. Desenvolvo APIs confiáveis, seguras e bem documentadas. Faço o planejamento, a configuração e o controle de bancos de dados relacionais e não relacionais.',
@@ -27,31 +27,22 @@ export const portfolioPt = {
   skills: ['React', 'TypeScript', 'UX/UI', 'PostgreSQL', 'MongoDB'],
   projects: [
     {
-      title: 'Dashboard de Produto',
+      title: 'Logs de Auditoria em CRM',
       description:
-        'Interface responsiva para acompanhar métricas, status e ações importantes em um único fluxo.',
-      stack: ['React', 'TypeScript', 'Tailwind'],
-      href: '#',
-      repo: '#',
-      image: heroImage,
+        'Sistema e interface de Logs de Auditoria para CRM de gestão de Leads',
+      stack: ['React', 'TypeScript', 'Nest', 'Prisma'],
+      href: 'https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads',
+      repo: 'https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads',
       year: '2026',
     },
     {
-      title: 'Landing Page SaaS',
+      title: 'Mapa interativo',
       description:
-        'Página objetiva para apresentar proposta de valor, planos e chamada para conversão.',
-      stack: ['React', 'Tailwind', 'Vite'],
-      href: '#',
-      repo: '#',
-      year: '2026',
-    },
-    {
-      title: 'Biblioteca de Componentes',
-      description:
-        'Conjunto de componentes reutilizáveis com padrões visuais, estados e variantes consistentes.',
-      stack: ['TypeScript', 'CSS', 'A11y'],
-      href: '#',
-      repo: '#',
+        'Mapa interativo para horários de faculdade, com atualização automática e interação com API.',
+      stack: ['HTML', 'CSS', 'JS'],
+      href: 'https://gerenciamento-pedagogico.vercel.app/mapa-guest',
+      repo: 'https://github.com/ErrorSquad-ABP/Gerenciamento_Pedagogico-Front',
+      image: project_1,
       year: '2025',
     },
   ],
